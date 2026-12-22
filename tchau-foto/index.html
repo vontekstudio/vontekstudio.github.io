@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'">
+<title>Tchau Foto: limpe a galeria do celular arrastando</title>
+<meta name="description" content="App para Android que mostra uma foto por vez. Arraste para apagar ou guardar e libere espaço. Nada some sem você confirmar.">
+<meta property="og:title" content="Tchau Foto">
+<meta property="og:description" content="Arraste, apague e libere espaço no celular.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<link rel="canonical" href="https://vontekstudio.github.io/tchau-foto/">
+<meta property="og:url" content="https://vontekstudio.github.io/tchau-foto/">
+<meta property="og:image" content="https://vontekstudio.github.io/img/destaque.png">
+<link rel="icon" href="../img/icone.png">
+<link rel="stylesheet" href="../estilo.css">
+<script src="../demo.js" defer></script>
+</head>
+<body>
+<header class="abertura">
+  <div class="largura topo">
+    <a class="marca" href="./"><img src="../img/icone.png" alt="" width="40" height="40">Tchau Foto</a>
+    <a href="privacidade.html">Privacidade</a>
+  </div>
+  <div class="largura palco">
+    <div class="chamada">
+      <h1>Dê tchau para as fotos que só ocupam espaço</h1>
+      <p>O Tchau Foto mostra uma foto por vez. Arraste para a esquerda para apagar e para a direita para guardar.</p>
+      <p class="breve">Em breve na Google Play</p>
+      <p class="requisito">Para celulares com Android 11 ou mais novo.</p>
+    </div>
+    <section class="demo" aria-label="Demonstração do gesto">
+      <div class="pilha">
+        <img class="carta" src="../img/nota.svg" alt="Foto de um cupom fiscal" data-mb="1.8" draggable="false">
+        <img class="carta" src="../img/gato.svg" alt="Foto de um gato" data-mb="2.1" draggable="false">
+        <img class="carta" src="../img/gato-tremido.svg" alt="Foto tremida do mesmo gato" data-mb="1.9" draggable="false">
+        <img class="carta" src="../img/praia.svg" alt="Foto de uma praia" data-mb="2.4" draggable="false">
+        <div class="fim" hidden>
+          <strong class="total" tabindex="-1"></strong>
+          <span>No app, você ainda revisa tudo antes de apagar.</span>
+          <button type="button" class="de-novo">Arrastar de novo</button>
+        </div>
+      </div>
+      <div class="botoes" hidden>
+        <button type="button" class="apagar">Apagar</button>
+        <button type="button" class="desfazer" disabled>Desfazer</button>
+        <button type="button" class="guardar">Guardar</button>
+      </div>
+      <p class="aviso" aria-live="polite">Estas fotos são desenhos de exemplo.</p>
+    </section>
+  </div>
+</header>
+
+<main>
+  <section class="largura telas">
+    <h2>Do primeiro arrasto ao espaço livre</h2>
+    <ol>
+      <li><img src="../img/tela-1.webp" alt="Tela do app com uma foto de praia arrastada para a esquerda e o aviso Apagar" width="543" height="1185" loading="lazy"><h3>Esquerda apaga</h3><p>A foto fica marcada. Ela ainda não saiu do celular.</p></li>
+      <li><img src="../img/tela-2.webp" alt="Tela do app com a foto de um gato arrastada para a direita e o aviso Guardar" width="543" height="1185" loading="lazy"><h3>Direita guarda</h3><p>Errou? Desfaça quantas vezes quiser.</p></li>
+      <li><img src="../img/tela-3.webp" alt="Tela de revisão com cinco itens marcados e os botões Apagar de vez e Mandar para a lixeira" width="543" height="1185" loading="lazy"><h3>Você revisa</h3><p>Apague de vez ou mande para a lixeira do celular.</p></li>
+      <li><img src="../img/tela-4.webp" alt="Tela final mostrando 5,5 MB liberados" width="543" height="1185" loading="lazy"><h3>O espaço aparece</h3><p>O app mostra quanto você liberou.</p></li>
+    </ol>
+  </section>
+
+  <section class="faixa">
+    <div class="largura">
+      <h2>Suas fotos não saem do celular</h2>
+      <p>O app funciona sem cadastro e sem internet. Nada é apagado antes de você confirmar na janela do Android.</p>
+      <p><a href="privacidade.html">Ler a política de privacidade</a></p>
+    </div>
+  </section>
+
+  <section class="largura contato" id="contato">
+    <h2>Contato</h2>
+    <p>Dúvida, problema ou sugestão? Escreva para <a href="mailto:vontekstudio@gmail.com">vontekstudio@gmail.com</a>.</p>
+  </section>
+</main>
+
+<footer class="largura">
+  <p>Tchau Foto é um app da <a href="../">Vontek Studio</a>.</p>
+  <p><a href="privacidade.html">Política de privacidade</a></p>
+</footer>
+</body>
+</html>
